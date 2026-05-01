@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Users, Heart, Globe2 } from 'lucide-react';
-import { ministries } from '../mock';
+import { ministries, galleryImages } from '../mock';
 
 const pillars = [
   { icon: BookOpen, title: 'Preach', text: "Preaching God's Word with truth and clarity." },
@@ -13,13 +13,31 @@ const pillars = [
 export default function About() {
   return (
     <div>
-      <section className="pt-36 md:pt-44 px-4 md:px-8 pb-16">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="pt-36 md:pt-44 px-4 md:px-8 pb-16 relative overflow-hidden">
+        <div className="hidden md:block absolute inset-0 pointer-events-none">
+          <div className="polaroid absolute floaty" style={{ top: '12%', right: '4%', width: 230, height: 170, transform: 'rotate(5deg)' }}>
+            <img src={galleryImages[0]} alt="" />
+          </div>
+          <div className="polaroid absolute floaty-2" style={{ bottom: '10%', right: '18%', width: 200, height: 260, transform: 'rotate(-6deg)' }}>
+            <img src={galleryImages[2]} alt="" />
+          </div>
+        </div>
+        <div className="relative max-w-[1200px] mx-auto">
           <div className="text-white/50 text-xs uppercase tracking-[0.25em] mb-6">About</div>
-          <h1 className="font-serif-display text-5xl md:text-7xl text-white leading-[1.02]">About New Life Church</h1>
+          <h1 className="font-serif-display text-5xl md:text-7xl text-white leading-[0.95]">About New Life Church</h1>
           <p className="mt-6 max-w-2xl text-white/70 text-lg leading-relaxed">
             New Life Church exists to connect people to God through His Word — transforming lives in Harrisburg, impacting Nepal, and reaching the world through media ministry, Bible training, and discipleship. We are more than a church building; we are a movement of believers committed to sharing the hope of Christ locally and globally.
           </p>
+        </div>
+      </section>
+
+      <section className="px-4 md:px-8 pb-20">
+        <div className="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+          {galleryImages.slice(0, 4).map((src, i) => (
+            <div key={i} className={`overflow-hidden rounded-2xl border border-white/10 ${i === 1 ? 'md:-translate-y-6' : ''} ${i === 3 ? 'md:translate-y-6' : ''}`}>
+              <img src={src} alt="" className="w-full h-full aspect-[4/5] object-cover hover:scale-[1.05] transition-transform duration-700" />
+            </div>
+          ))}
         </div>
       </section>
 

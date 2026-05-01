@@ -1,6 +1,6 @@
 import React from 'react';
 import { User } from 'lucide-react';
-import { leadPastor, teamGroups } from '../mock';
+import { leadPastor, teamGroups, galleryImages } from '../mock';
 
 function Avatar({ name }) {
   const initials = name
@@ -24,10 +24,18 @@ function Avatar({ name }) {
 export default function Leadership() {
   return (
     <div>
-      <section className="pt-36 md:pt-44 px-4 md:px-8 pb-16">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="pt-36 md:pt-44 px-4 md:px-8 pb-16 relative overflow-hidden">
+        <div className="hidden md:block absolute inset-0 pointer-events-none">
+          <div className="polaroid absolute floaty" style={{ top: '14%', right: '6%', width: 220, height: 170, transform: 'rotate(6deg)' }}>
+            <img src={galleryImages[1]} alt="" />
+          </div>
+          <div className="polaroid absolute floaty-3" style={{ bottom: '8%', right: '22%', width: 190, height: 240, transform: 'rotate(-5deg)' }}>
+            <img src={galleryImages[3]} alt="" />
+          </div>
+        </div>
+        <div className="relative max-w-[1200px] mx-auto">
           <div className="text-white/50 text-xs uppercase tracking-[0.25em] mb-6">Leadership</div>
-          <h1 className="font-serif-display text-5xl md:text-7xl text-white leading-[1.02]">Meet Our Team</h1>
+          <h1 className="font-serif-display text-5xl md:text-7xl text-white leading-[0.95]">Meet Our Team</h1>
           <p className="mt-6 max-w-2xl text-white/70 text-lg leading-relaxed">
             Our leaders are committed to sound doctrine, faithful preaching, and loving service — shepherding the church with humility and integrity.
           </p>

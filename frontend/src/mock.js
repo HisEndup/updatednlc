@@ -16,6 +16,17 @@ export const siteInfo = {
   logoWhite: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/rms84wc2_Logo.jpg',
 };
 
+export const galleryImages = [
+  'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/eho5qv2n_645512344_1355560749949334_146063201305502999_n.jpg',
+  'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/pwfl952g_645935931_1355560959949313_5665676378930649808_n.jpg',
+  'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/2vcr1ozv_651071813_1366645995507476_8304784722812669326_n.jpg',
+  'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/37zuevix_652997270_1366646235507452_3283104014089573213_n.jpg',
+  'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/icfymst8_675190078_1396165999222142_2073329020090315610_n.jpg',
+  'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/s4bykmxb_674540868_1396166109222131_1663741093437346498_n.jpg',
+  'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/h2va6rcx_664872812_1384856057019803_8604818407829425298_n.jpg',
+  'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/kdmce6ej_645569159_1355560506616025_7261943133508419481_n.jpg',
+];
+
 export const heroSlides = [
   {
     id: 1,
@@ -23,7 +34,7 @@ export const heroSlides = [
     subtitle: 'Join Us Sunday!',
     description:
       "A Christ-centered, Spirit-empowered church where lives are transformed, families are restored, and communities are renewed through the gospel of Jesus Christ.",
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/icfymst8_675190078_1396165999222142_2073329020090315610_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/eho5qv2n_645512344_1355560749949334_146063201305502999_n.jpg',
     primaryCta: { label: 'Plan Your Visit', href: '/visit' },
     secondaryCta: { label: 'Watch Online', href: '/sermons' },
   },
@@ -33,7 +44,7 @@ export const heroSlides = [
     subtitle: 'A Movement of Believers',
     description:
       'We are more than a church building; we are a movement of believers committed to sharing the hope of Christ locally and globally.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/s4bykmxb_674540868_1396166109222131_1663741093437346498_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/37zuevix_652997270_1366646235507452_3283104014089573213_n.jpg',
     primaryCta: { label: 'About Us', href: '/about' },
     secondaryCta: { label: 'Give', href: '/give' },
   },
@@ -43,7 +54,7 @@ export const heroSlides = [
     subtitle: 'Come As You Are',
     description:
       'Experience biblical preaching, authentic worship, and a loving church family that will welcome you home.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/h2va6rcx_664872812_1384856057019803_8604818407829425298_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/2vcr1ozv_651071813_1366645995507476_8304784722812669326_n.jpg',
     primaryCta: { label: 'Plan Your Visit', href: '/visit' },
     secondaryCta: { label: 'Get Connected', href: '/contact' },
   },
@@ -54,25 +65,25 @@ export const ministries = [
     id: 'worship',
     title: 'Worship Ministry',
     description: 'Leading the congregation into heartfelt, Spirit-filled worship every Sunday.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/s4bykmxb_674540868_1396166109222131_1663741093437346498_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/37zuevix_652997270_1366646235507452_3283104014089573213_n.jpg',
   },
   {
     id: 'youth',
     title: 'Youth Ministry',
     description: 'Where students experience God and grow in a deep relationship with Him.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/icfymst8_675190078_1396165999222142_2073329020090315610_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/eho5qv2n_645512344_1355560749949334_146063201305502999_n.jpg',
   },
   {
     id: 'family',
     title: 'Family Ministry',
     description: 'Helping families live out the gospel together at home, church and in community.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/h2va6rcx_664872812_1384856057019803_8604818407829425298_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/pwfl952g_645935931_1355560959949313_5665676378930649808_n.jpg',
   },
   {
     id: 'missions',
     title: 'Missions & Outreach',
     description: 'Reaching Harrisburg, Nepal, and the nations through the gospel of Christ.',
-    image: 'https://customer-assets.emergentagent.com/job_245f25a4-54c1-4e4b-9d95-4cf59a7fcc68/artifacts/kdmce6ej_645569159_1355560506616025_7261943133508419481_n.jpg',
+    image: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/2vcr1ozv_651071813_1366645995507476_8304784722812669326_n.jpg',
   },
   {
     id: 'discipleship',
