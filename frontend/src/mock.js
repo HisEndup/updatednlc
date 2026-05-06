@@ -129,7 +129,7 @@ export const teamGroups = [
     category: 'Advisors',
     members: [
       { name: 'Mr. Bhim Biswa', role: 'Advisor', photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/qvbo4k1o_Advisor%20Mr.%20Bhim%20Biswa.jpeg' },
-      { name: 'Mr. Saha Biswa', role: 'Advisor' },
+      { name: 'Mr. Saha Biswa', role: 'Advisor', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/saha-biswa-D_zpVd7t.jpeg' },
     ],
   },
   {
@@ -142,15 +142,15 @@ export const teamGroups = [
   },
   {
     category: 'General Secretary',
-    members: [{ name: 'Mr. Deepak Das', role: 'General Secretary' }],
+    members: [{ name: 'Mr. Deepak Das', role: 'General Secretary', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/deepak-das-DA-714Ta.jpeg' }],
   },
   {
     category: 'Treasurer',
-    members: [{ name: 'Mr. Ajay Pariyar', role: 'Treasurer' }],
+    members: [{ name: 'Mr. Ajay Pariyar', role: 'Treasurer', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/ajay-pariyar-CI9we-Qq.jpeg' }],
   },
   {
     category: 'Worship Coordinator',
-    members: [{ name: 'Mr. Akash Siwa', role: 'Worship Coordinator' }],
+    members: [{ name: 'Mr. Akash Siwa', role: 'Worship Coordinator', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/akash-siwa-C7qVMfws.jpeg' }],
   },
   {
     category: 'Mother Leader',
@@ -159,17 +159,17 @@ export const teamGroups = [
   {
     category: 'Technical Team',
     members: [
-      { name: 'Mr. Prakash Sunam', role: 'Sound Technician' },
-      { name: 'Bikash Shankar', role: 'Technician & Sound System Coordinator' },
+      { name: 'Mr. Prakash Sunam', role: 'Sound Technician', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/prakash-sunam-DwuAnepk.jpeg' },
+      { name: 'Bikash Shankar', role: 'Technician & Sound System Coordinator', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/bikash-shankar-CUjIzhIK.jpeg' },
     ],
   },
   {
     category: 'Security Team',
-    members: [{ name: 'Mr. Anup Sundas', role: 'NLC Security' }],
+    members: [{ name: 'Mr. Anup Sundas', role: 'NLC Security', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/anup-sundas-CaGlxHRd.jpeg' }],
   },
   {
     category: 'Department Leaders',
-    members: [{ name: 'Chhabi Mongar', role: 'Kitchen Department Lead' }],
+    members: [{ name: 'Chhabi Mongar', role: 'Kitchen Department Lead', photo: 'https://tanstack-start-app.nlchurch.workers.dev/assets/chhabi-mongar-CACjTFkN.jpeg' }],
   },
 ];
 
