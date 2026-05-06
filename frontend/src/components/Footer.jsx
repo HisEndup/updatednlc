@@ -34,7 +34,7 @@ export default function Footer() {
       <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-16">
         <div className="grid md:grid-cols-12 gap-10">
           <div className="md:col-span-5">
-            <img src={siteInfo.logoWhite} alt="New Life Church" className="h-14 w-auto logo-white" />
+            <img src={siteInfo.logoWhite} alt="New Life Church" className="h-14 w-auto" />
             <p className="mt-6 text-white/60 leading-relaxed max-w-sm">
               A Christ-centered, Spirit-empowered church where lives are transformed, families are restored, and communities are renewed.
             </p>

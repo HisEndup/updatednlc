@@ -2,7 +2,7 @@ import React from 'react';
 import { User } from 'lucide-react';
 import { leadPastor, teamGroups, galleryImages } from '../mock';
 
-function Avatar({ name }) {
+function Avatar({ name, photo }) {
   const initials = name
     .replace(/Pastor|Mr\.|Ps\.|Elder|Evangelist/gi, '')
     .trim()
@@ -10,6 +10,13 @@ function Avatar({ name }) {
     .map((w) => w[0])
     .slice(0, 2)
     .join('');
+  if (photo) {
+    return (
+      <div className="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-white/10 bg-[#0a0a0c]">
+        <img src={photo} alt={name} className="w-full h-full object-cover hover:scale-[1.04] transition-transform duration-700" />
+      </div>
+    );
+  }
   return (
     <div className="aspect-[4/5] w-full rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 flex items-center justify-center relative overflow-hidden">
       <div className="absolute inset-0 opacity-40" style={{background:'radial-gradient(circle at 50% 30%, rgba(255,255,255,0.08), transparent 60%)'}} />
@@ -47,13 +54,19 @@ export default function Leadership() {
           <div className="grid md:grid-cols-5 gap-0">
             <div className="md:col-span-2 p-6 md:p-8">
               <div className="max-w-sm">
-                <Avatar name={leadPastor.name} />
+                <Avatar name={leadPastor.name} photo={leadPastor.photo} />
               </div>
             </div>
             <div className="md:col-span-3 p-8 md:p-12 border-t md:border-t-0 md:border-l border-white/10">
               <div className="text-white/50 text-xs uppercase tracking-[0.25em] mb-3">{leadPastor.role}</div>
               <h2 className="font-serif-display text-3xl md:text-5xl text-white leading-[1.05]">{leadPastor.name}</h2>
               <p className="mt-5 text-white/70 leading-relaxed">{leadPastor.bio}</p>
+              {leadPastor.globalMission && (
+                <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                  <div className="text-white/50 text-xs uppercase tracking-[0.22em] mb-2">Global Mission</div>
+                  <p className="text-white/80 leading-relaxed">{leadPastor.globalMission}</p>
+                </div>
+              )}
               <div className="mt-6">
                 <div className="text-white/50 text-xs uppercase tracking-[0.22em] mb-3">Deeply committed to</div>
                 <ul className="grid sm:grid-cols-2 gap-2 text-white/80 text-sm">
@@ -88,10 +101,13 @@ export default function Leadership() {
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
                   {group.members.map((m) => (
                     <div key={m.name} className="nlc-card rounded-2xl border border-white/10 bg-[#0d0d10] p-3">
-                      <Avatar name={m.name} />
+                      <Avatar name={m.name} photo={m.photo} />
                       <div className="px-2 pt-4 pb-2">
                         <div className="text-white font-medium text-base leading-tight">{m.name}</div>
                         <div className="text-white/50 text-xs mt-1">{m.role}</div>
+                        {m.bio && (
+                          <p className="mt-3 text-white/60 text-xs leading-relaxed">{m.bio}</p>
+                        )}
                       </div>
                     </div>
                   ))}

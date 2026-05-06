@@ -109,8 +109,9 @@ export const upcomingEvents = [
 export const leadPastor = {
   name: 'Pastor Ramesh Gajmer',
   role: 'Lead Pastor',
-  photo: null,
+  photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/kj2g21fk_Lead%20Pastor%20Ramesh%20Gajmer.jpeg',
   bio: 'Pastor Ramesh Gajmer is a Reformed pastor serving as the Lead Pastor of New Life Church. He holds a Master of Divinity (M.Div.) from Reformation International Theological Seminary in Florida. Through preaching, writing, discipleship, and Bachan TV ministry, Pastor Gajmer faithfully ministers to Nepali communities worldwide, equipping believers with biblical truth and strengthening the global church.',
+  globalMission: 'Pastor Ramesh has helped support 17 rural churches, funding this work from his own personal resources rather than ministry funds.',
   commitments: [
     'The authority of Scripture',
     'Sound biblical doctrine',
@@ -122,22 +123,22 @@ export const leadPastor = {
 export const teamGroups = [
   {
     category: 'Pastors',
-    members: [{ name: 'Pastor Bishan Gajmer', role: 'Pastor' }],
+    members: [{ name: 'Pastor Bishan Gajmer', role: 'Pastor', photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/rndwbb6s_Pastor%20Bishan%20Gajmer.jpeg', bio: 'Pastor Bishan serves as both a pastor and a Deputy Police Officer, committed to spiritual leadership and community service.' }],
   },
   {
     category: 'Advisors',
     members: [
-      { name: 'Mr. Bhim Biswa', role: 'Advisor' },
+      { name: 'Mr. Bhim Biswa', role: 'Advisor', photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/qvbo4k1o_Advisor%20Mr.%20Bhim%20Biswa.jpeg' },
       { name: 'Mr. Saha Biswa', role: 'Advisor' },
     ],
   },
   {
     category: 'Elder',
-    members: [{ name: 'Elder Govinda Sunam', role: 'Elder' }],
+    members: [{ name: 'Elder Govinda Sunam', role: 'Elder', photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/2lrvmg7q_Elder%20Govinda%20Sunam.jpeg' }],
   },
   {
     category: 'Evangelist',
-    members: [{ name: 'Evangelist Purna Shankar', role: 'Evangelist' }],
+    members: [{ name: 'Evangelist Purna Shankar', role: 'Evangelist', photo: 'https://customer-assets.emergentagent.com/job_nlc-worship/artifacts/nzs03wy9_Evangelist%20Purna%20Shankar.jpeg' }],
   },
   {
     category: 'General Secretary',
@@ -159,7 +160,7 @@ export const teamGroups = [
     category: 'Technical Team',
     members: [
       { name: 'Mr. Prakash Sunam', role: 'Sound Technician' },
-      { name: 'Shankar', role: 'Technician & Sound System Coordinator' },
+      { name: 'Bikash Shankar', role: 'Technician & Sound System Coordinator' },
     ],
   },
   {
@@ -168,7 +169,7 @@ export const teamGroups = [
   },
   {
     category: 'Department Leaders',
-    members: [{ name: 'Mr. C. Ongar', role: 'Kitchen Department Lead' }],
+    members: [{ name: 'Chhabi Mongar', role: 'Kitchen Department Lead' }],
   },
 ];
 
@@ -189,4 +190,23 @@ export const sermonCategories = [
   'Devotional',
   'Mission Update',
   'Church News',
+];
+
+export const youtubeChannel = {
+  handle: '@bachantv',
+  url: 'https://www.youtube.com/@bachantv',
+  videosUrl: 'https://www.youtube.com/@bachantv/videos',
+  featured: 'Bu68UG48Er4',
+};
+
+export const youtubeVideos = [
+  { id: 'Bu68UG48Er4', title: 'Christians Should Not Fight Tangled in Troubles', date: 'Latest' },
+  { id: 'feat-1', title: 'येशूतर्फ हेर्ने बिश्वास — जीवन परिवर्तनको सुरुवात', date: 'Recent', linkOnly: true },
+  { id: 'feat-2', title: 'परमेश्वरको मौका चिन्नेले जीवन परिवर्तन गर्छ', date: 'Recent', linkOnly: true },
+  { id: 'feat-3', title: 'Showy Righteousness — The Biggest Danger to Spiritual Life', date: 'Recent', linkOnly: true },
+  { id: 'feat-4', title: 'मानिसले अस्वीकार गरेपनि परमेश्वरले स्वीकार गर्नुहुन्छ', date: 'Recent', linkOnly: true },
+  { id: 'feat-5', title: 'Powerful Blessing & Healing Word of God', date: 'Playlist', linkOnly: true },
+  { id: 'feat-6', title: 'Ramesh Gajmer Nepali Sermon Series', date: 'Playlist', linkOnly: true },
+  { id: 'feat-7', title: 'Testimonies — Stories of Transformation', date: 'Playlist', linkOnly: true },
+  { id: 'feat-8', title: 'New Nepali Christian Songs', date: 'Playlist', linkOnly: true },
 ];

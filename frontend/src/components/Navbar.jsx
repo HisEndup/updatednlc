@@ -74,7 +74,7 @@ export default function Navbar() {
               <img
                 src={siteInfo.logoWhite}
                 alt="New Life Church"
-                className="h-10 md:h-12 w-auto logo-white"
+                className="h-10 md:h-12 w-auto"
               />
             </Link>
           </div>
@@ -114,7 +114,7 @@ export default function Navbar() {
           <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-8">
             <div className="flex items-center justify-between">
               <Link to="/" onClick={() => setOpen(false)} className="flex items-center gap-2">
-                <img src={siteInfo.logoWhite} alt="New Life Church" className="h-12 w-auto logo-white" />
+                <img src={siteInfo.logoWhite} alt="New Life Church" className="h-12 w-auto" />
               </Link>
               <button
                 aria-label="Close menu"
